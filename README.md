@@ -10,6 +10,6 @@ If your project is on Git, the recommended setup is to simply [submodule](https:
 
 Feel free to use the issues pages for feedback.
 
-## Contribution 
+## Contribution
 
 Do not hesitate to issue a pull request for features or ports.
